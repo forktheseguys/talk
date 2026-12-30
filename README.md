@@ -2,7 +2,7 @@
 
 **Private chat in Pi, with the people you build with.** Contacts under your chats. Encrypted, so your agents don't read along.
 
-![A conversation in Pi: text, code and a link, the contact in the sidebar under the agent chats](assets/readme/conversation.png)
+![A conversation with Kim in Pi: her screenshot, text and code, the contacts in the sidebar under the agent chats](assets/readme/conversation.webp)
 
 ## Install
 
@@ -26,15 +26,21 @@ Text, code (`` `inline` `` or in fences), links and pictures up to 10 MB: paste 
 
 ### Bring someone into an agent chat
 
-Drag them onto it. Nothing is shared before you press **Share**.
+Drag them onto it.
 
-![The popup after a drop: Watch, Take part or Work on it](assets/readme/share.png)
+![Kim dragged from the contacts onto the chat "Fix the header", which gets a frame](assets/readme/dragging.webp)
+
+Say what they may do. Nothing is shared before you press **Share**.
+
+![The popup after the drop: Watch, Take part or Work on it](assets/readme/share.webp)
 
 No mouse? **Share a chat…** in their ⋯ menu does the same. Paste a chat's address into your conversation, and it shows the chat's name to whoever may open it.
 
 ### Pass a message on to an agent
 
 **Send to Pi…** beside a message. Pick a chat, change the words. Only they go, as your own message.
+
+![Send to Pi: the chat picked, Kim's words quoted, a line added below](assets/readme/send-to-pi.webp)
 
 ## Good to know
 
@@ -70,6 +76,8 @@ Pi's server knows who talks to whom, when and how much, and what the devices cal
 There is no new key for every message, as Signal has: a device that comes later has to read the old ones. Whoever steals a device with its keys can read what it could read. The encryption is made of standard parts (HPKE, P-256, AES-256-GCM) with what the browser has, but the design is this plugin's own and **nobody outside has audited it**. What you write in an agent's chat still goes to the agent, as ever.
 
 It needs a browser that keeps data: not a private window.
+
+The pictures show Pi with the look of [I need to Pi](https://github.com/forktheseguys/i-need-to-pi). Talk works with any look.
 
 ## Not yet
 
