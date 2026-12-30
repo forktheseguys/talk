@@ -1,0 +1,28 @@
+{
+	"name": "pi-roam-talk",
+	"version": "0.1.0",
+	"description": "Private chat in Pi with the people you build with. Encrypted, so your agents can't read it. Drag a contact onto an agent chat to share it.",
+	"type": "module",
+	"license": "MIT",
+	"repository": "github:forktheseguys/talk",
+	"keywords": [
+		"pi-roam-plugin",
+		"chat",
+		"encrypted",
+		"collaboration"
+	],
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"scripts": {
+		"check": "tsc -p . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 --test-force-exit \"test/*.test.ts\""
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0",
+		"typescript": "7.1.1-rc"
+	}
+}

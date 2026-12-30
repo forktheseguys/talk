@@ -1,0 +1,18 @@
+schema: spec-driven
+
+# What can't be told from the code, and has to hold for every change.
+context: |
+  Talk is a plugin for Pi Roam, a place where people and AI agents work. The agents have a shell on the machine the Pi runs on.
+  - No packages. Talk uses what the browser and Pi Roam have, so it installs from a ZIP without Node.js.
+  - Never claim more privacy than the code has. A claim in the README about who can read what needs a test that shows it.
+  - Pi's sign-in says who someone is. Talk builds no identity of its own: no numbers to compare, no recovery codes.
+  - Nobody is ever left without a way on that the page offers.
+  - Pi Roam 1.10 is the oldest version that has to work.
+  - Tests run in Chromium. A change to what a browser keeps, or to its cryptography, has to be tried in WebKit too (Safari, Pi's Mac app).
+  - Words on the page are short and plain, and say what to do next.
+
+rules:
+  proposal:
+    - Say what stays out.
+  specs:
+    - Say what a person sees, not how it is built, except where another program has to match it.
